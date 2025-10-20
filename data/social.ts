@@ -18,6 +18,7 @@ export type Social = {
     zhihu?: string
     email?: string
     discord?: string
+    homePage?: string
 }
 
 type SocialValue = {
@@ -37,6 +38,7 @@ const social: Social = {
     // cloudmusic: 'https://music.163.com/#/user/home?id=1333010742',
     email: 'mailto:peirenlei@163.com',
     // discord: 'https://discord.gg/M8cVcjDxkz',
+    homePage: 'https://peirenlei.cn'
 }
 
 const socialSet: Record<keyof Social | 'rss', SocialValue> = {
@@ -98,6 +100,12 @@ const socialSet: Record<keyof Social | 'rss', SocialValue> = {
         href: '/blog/rss.xml',
         title: 'RSS',
         icon: 'ri:rss-line',
+        color: '#FFA501',
+    },
+    homePage: {
+        href: social.homePage,
+        title: '博客',
+        icon: 'ri:home-4-line',
         color: '#FFA501',
     },
 }
