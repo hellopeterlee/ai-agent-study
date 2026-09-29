@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://peirenlei.cn
+Sitemap: https://peirenlei.cn/sitemap.xml
