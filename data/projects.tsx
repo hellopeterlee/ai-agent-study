@@ -1,5 +1,14 @@
 export const projects: Project[] = [
   {
+    title: 'Chalyn',
+    description: '💴 面向日本市场的二手物品即时回收变现平台（リセールアプリ）：用户把闲置物品交给平台、估价后直接换成现金。覆盖 PHP Webman API、React + Ant Design 管理后台、Next.js 15 官网落地页与 Flutter App 四端，后端部署在 AWS ECS，管理端 API 正分期迁移至 Go + Gin',
+    preview: '/img/project/chalyn-01.png',
+    website: 'https://chalyn.com',
+    source: '/blog/chalyn',
+    tags: ['product', 'large', 'favorite'],
+    type: 'commerce',
+  },
+  {
     title: '优尾惠微信朋友圈商城',
     description: '🦖 基于微信 iPad 协议深度开发的朋友圈智能数据聚合与电商化解决方案，实现微商内容自动化采集、结构化处理与多端同步分发',
     preview: '/img/project/pyqmall-01.png',
