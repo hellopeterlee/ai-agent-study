@@ -2,6 +2,36 @@
 const blogPluginExports = require('@docusaurus/plugin-content-blog')
 const { default: blogPlugin } = blogPluginExports
 
+function getLangChainLessonNumber(post) {
+  const permalink = post.metadata.permalink || ''
+  const match = permalink.match(/\/blog\/langchain\/lesson-(\d+)-/)
+  return match ? Number(match[1]) : null
+}
+
+function compareBlogPosts(a, b) {
+  const stickyDifference = (b.metadata.frontMatter.sticky || 0) - (a.metadata.frontMatter.sticky || 0)
+  if (stickyDifference !== 0) {
+    return stickyDifference
+  }
+
+  const aLesson = getLangChainLessonNumber(a)
+  const bLesson = getLangChainLessonNumber(b)
+
+  // LangChain 教程是一个连续课程，始终按 01、02、03……的学习顺序排列。
+  if (aLesson !== null && bLesson !== null) {
+    return aLesson - bLesson
+  }
+  if (aLesson !== null) {
+    return -1
+  }
+  if (bLesson !== null) {
+    return 1
+  }
+
+  // 其他文章继续保持博客原有的时间顺序。
+  return new Date(b.metadata.date).getTime() - new Date(a.metadata.date).getTime()
+}
+
 async function blogPluginEnhanced(context, options) {
   const blogPluginInstance = await blogPlugin(context, options)
   const { postsPerPage } = options
@@ -9,8 +39,8 @@ async function blogPluginEnhanced(context, options) {
   return {
     ...blogPluginInstance,
     async contentLoaded({ content, allContent, actions }) {
-      // Sort blog with sticky
-      content.blogPosts.sort((a, b) => (b.metadata.frontMatter.sticky || 0) - (a.metadata.frontMatter.sticky || 0))
+      // 先处理 sticky，再保证 LangChain 系列按学习顺序排列。
+      content.blogPosts.sort(compareBlogPosts)
 
       // Group posts by postsPerPage
       const groupedPosts = Array.from({ length: Math.ceil(content.blogPosts.length / postsPerPage) }, (_, i) => ({
