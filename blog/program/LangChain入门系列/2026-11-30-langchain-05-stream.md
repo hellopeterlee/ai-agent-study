@@ -12,6 +12,8 @@ description: "理解 stream 方法，让模型回答逐步返回，而不是等�
 
 <!-- truncate -->
 
+对应代码：[lesson_05_stream.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_05_stream.py)。
+
 ## 一、普通调用和流式调用
 
 普通调用：

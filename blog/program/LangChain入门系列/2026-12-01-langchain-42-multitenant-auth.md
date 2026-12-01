@@ -24,6 +24,8 @@ description: "为 Agent API 增加租户上下文、身份认证、权限检查�
 
 <!-- truncate -->
 
+对应代码：[lesson_42_multitenant_auth.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_42_multitenant_auth.py)。
+
 ## 一、什么是多租户
 
 多租户表示一套应用服务多个客户，但客户之间的数据必须隔离：

@@ -12,6 +12,8 @@ description: "使用文档元数据过滤检索范围，并让回答可以追溯
 
 <!-- truncate -->
 
+对应代码：[lesson_13_metadata_filter.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_13_metadata_filter.py)。
+
 ## 一、什么是 Metadata
 
 一个 Document 不只有正文：

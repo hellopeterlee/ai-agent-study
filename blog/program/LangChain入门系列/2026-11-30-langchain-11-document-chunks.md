@@ -12,6 +12,8 @@ description: "理解为什么要切分文档，以及 chunk_size 和 chunk_overl
 
 <!-- truncate -->
 
+对应代码：[lesson_11_document_chunks.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_11_document_chunks.py)。
+
 ## 一、为什么要切分文档
 
 如果一篇文档包含几十页内容，整篇文档只有一个向量，会产生两个问题：

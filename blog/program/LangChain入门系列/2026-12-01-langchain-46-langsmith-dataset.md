@@ -14,6 +14,8 @@ description: "把固定问题集整理成 LangSmith Dataset，连接本地回归
 
 <!-- truncate -->
 
+对应代码：[lesson_46_langsmith_dataset.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_46_langsmith_dataset.py)。
+
 ## 一、为什么需要数据集
 
 零散的测试问题容易丢失，数据集可以保存：

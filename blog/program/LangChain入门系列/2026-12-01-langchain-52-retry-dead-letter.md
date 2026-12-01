@@ -14,6 +14,8 @@ description: "学习 Agent 任务失败后的重试、最大尝试次数和死�
 
 <!-- truncate -->
 
+对应代码：[lesson_52_retry_dead_letter.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_52_retry_dead_letter.py)。
+
 ## 一、为什么需要重试
 
 网络超时、模型服务暂时不可用、第三方接口限流，都可能只是临时故障。

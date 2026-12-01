@@ -14,6 +14,8 @@ Agent 会处理用户输入、网页内容和工具返回值，因此必须把�
 
 <!-- truncate -->
 
+对应代码：[lesson_59_agent_security.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_59_agent_security.py)。
+
 ## 一、Prompt Injection
 
 恶意输入可能尝试覆盖系统指令：

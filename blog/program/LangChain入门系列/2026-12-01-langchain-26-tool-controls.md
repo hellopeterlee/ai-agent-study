@@ -12,6 +12,8 @@ description: "从零理解 Agent 工具为什么需要超时、取消和并发�
 
 <!-- truncate -->
 
+对应代码：[lesson_26_tool_controls.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_26_tool_controls.py)。
+
 但是，并发只是“让多个任务一起开始”。一个真正能上线的 Agent 还要回答三个问题：
 
 1. 某个工具一直不返回怎么办？

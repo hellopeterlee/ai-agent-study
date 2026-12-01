@@ -14,6 +14,8 @@ Agent 的答案不是传统函数那样只有一个固定返回值，因此不�
 
 <!-- truncate -->
 
+对应代码：[lesson_70_evaluation.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_70_evaluation.py)。
+
 ## 一、评测数据集
 
 第 70 课使用 ```EvaluationCase```：

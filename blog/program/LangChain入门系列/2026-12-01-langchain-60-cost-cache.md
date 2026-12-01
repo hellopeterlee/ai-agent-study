@@ -18,6 +18,8 @@ description: "学习给 Agent 增加响应缓存、Token 预算和成本上限�
 
 <!-- truncate -->
 
+对应代码：[lesson_60_cost_cache.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_60_cost_cache.py)。
+
 ## 一、为什么要缓存模型回答
 
 假设用户连续两次问：

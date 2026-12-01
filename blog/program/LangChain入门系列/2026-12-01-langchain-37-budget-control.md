@@ -20,6 +20,8 @@ Agent 的能力越强，越不能让它无限调用模型和工具。
 
 <!-- truncate -->
 
+对应代码：[lesson_37_budget_control.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_37_budget_control.py)。
+
 ## 一、为什么需要预算
 
 没有预算的 Agent 可能出现：

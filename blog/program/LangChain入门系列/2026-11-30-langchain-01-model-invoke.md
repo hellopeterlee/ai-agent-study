@@ -12,6 +12,8 @@ description: "从零理解 LangChain，并完成第一个模型调用。"
 
 <!-- truncate -->
 
+对应代码：[lesson_01_model_invoke.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_01_model_invoke.py)。
+
 ## 一、LangChain 是什么
 
 大语言模型本身只负责“根据输入生成输出”。LangChain 做的事情，是把模型和 Prompt、输出解析器、历史记录、知识库、工具等能力连接起来。

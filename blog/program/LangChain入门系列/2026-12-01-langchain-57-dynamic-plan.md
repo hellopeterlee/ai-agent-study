@@ -16,6 +16,8 @@ description: "使用 LangGraph Send 动态拆分任务，让多个 Worker 并行
 
 <!-- truncate -->
 
+对应代码：[lesson_57_dynamic_plan.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_57_dynamic_plan.py)。
+
 ## 一、固定流程的限制
 
 固定图：

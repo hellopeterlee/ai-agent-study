@@ -12,6 +12,8 @@ description: "从零理解如何观察 LangGraph Agent 的节点执行、工具�
 
 <!-- truncate -->
 
+对应代码：[lesson_24_agent_observability.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_24_agent_observability.py)。
+
 - 第 20 步：Agent 可以循环调用工具
 - 第 21 步：Agent 可以记住多轮会话
 - 第 22 步：高风险工具执行前需要人工确认

@@ -19,6 +19,8 @@ description: "准备 Agent 的 Docker、Nginx 和 HTTPS 配置，理解容器、
 
 <!-- truncate -->
 
+对应代码：[lesson_47_deployment_config.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_47_deployment_config.py)。
+
 ## 一、容器和反向代理的职责
 
 ```text

@@ -14,6 +14,8 @@ description: "把长时间运行的 Agent 拆成初始化、推进、查询和�
 
 <!-- truncate -->
 
+对应代码：[lesson_54_long_task_api.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_54_long_task_api.py)。
+
 ## 一、为什么不能让请求一直等待
 
 不推荐：

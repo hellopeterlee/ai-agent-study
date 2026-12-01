@@ -14,6 +14,8 @@ description: "学习在 Agent 发布前检查关键文件和安全边界，并�
 
 <!-- truncate -->
 
+对应代码：[lesson_61_release_pipeline.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_61_release_pipeline.py)。
+
 ## 一、什么是发布门禁
 
 发布门禁就是“没有通过检查，就不允许进入下一步”。

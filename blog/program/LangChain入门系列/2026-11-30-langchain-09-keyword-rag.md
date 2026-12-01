@@ -12,6 +12,8 @@ RAG 的全称是 Retrieval-Augmented Generation，中文通常翻译为“检索
 
 <!-- truncate -->
 
+对应代码：[lesson_09_keyword_rag.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_09_keyword_rag.py)。
+
 ## 一、为什么需要 RAG
 
 普通调用是：

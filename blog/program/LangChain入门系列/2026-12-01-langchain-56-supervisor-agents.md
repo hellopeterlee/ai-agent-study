@@ -14,6 +14,8 @@ description: "使用 Supervisor 统一路由 Researcher 和 Writer，理解多 A
 
 <!-- truncate -->
 
+对应代码：[lesson_56_supervisor_agents.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_56_supervisor_agents.py)。
+
 ## 一、为什么要拆分 Agent
 
 单 Agent 模式：

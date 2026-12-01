@@ -12,6 +12,8 @@ description: "从零理解 LangGraph Agent 的记忆：使用 Checkpointer 和 t
 
 <!-- truncate -->
 
+对应代码：[lesson_21_agent_memory.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_21_agent_memory.py)。
+
 ```text
 START → agent → tools → agent → END
 ```

@@ -16,6 +16,8 @@ description: "把 PostgreSQL 事务、Redis Streams 和 Worker 连接起来，�
 
 <!-- truncate -->
 
+对应代码：[lesson_51_inbox_outbox.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_51_inbox_outbox.py)。
+
 ## 一、先看一个危险场景
 
 假设用户提交了一个任务：

@@ -14,6 +14,8 @@ description: "学习给 MCP 工具增加 Token、Scope 和过期时间检查，�
 
 <!-- truncate -->
 
+对应代码：[lesson_72_mcp_authorization.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_72_mcp_authorization.py)。
+
 ## 一、白名单和授权的区别
 
 白名单回答：

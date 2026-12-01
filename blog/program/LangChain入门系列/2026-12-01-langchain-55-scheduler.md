@@ -14,6 +14,8 @@ description: "学习如何给 Agent 任务设置优先级、并发上限和超�
 
 <!-- truncate -->
 
+对应代码：[lesson_55_scheduler.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_55_scheduler.py)。
+
 ## 一、为什么需要调度
 
 如果同时执行 100 个模型任务，可能导致：

@@ -12,6 +12,8 @@ description: "理解 LangChain 表达式语言 LCEL，并组装第一条处理�
 
 <!-- truncate -->
 
+对应代码：[lesson_04_lcel_chain.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_04_lcel_chain.py)。
+
 ## 一、什么是 LCEL
 
 LCEL 是 LangChain Expression Language，也就是 LangChain 表达式语言。它允许我们使用 `|` 把多个 Runnable 连接起来：

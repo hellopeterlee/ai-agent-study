@@ -21,6 +21,8 @@ description: "从纯函数测试、假模型注入和整图测试入手，让 Ag
 
 <!-- truncate -->
 
+对应代码：[lesson_33_agent_testing.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_33_agent_testing.py)。
+
 ## 一、为什么 Agent 更需要测试
 
 普通函数通常是：

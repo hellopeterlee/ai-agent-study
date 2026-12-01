@@ -16,6 +16,8 @@ description: "使用固定问题集和确定性评分器评估 Agent，建立修
 
 <!-- truncate -->
 
+对应代码：[lesson_34_offline_evaluation.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_34_offline_evaluation.py)。
+
 ## 一、什么是离线评估
 
 离线评估就是在发布前，拿一组已经准备好的问题测试当前版本。

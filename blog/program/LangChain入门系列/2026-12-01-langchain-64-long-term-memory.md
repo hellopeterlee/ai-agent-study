@@ -14,6 +14,8 @@ description: "理解短期 Checkpointer 和长期记忆的区别，并用 Postgr
 
 <!-- truncate -->
 
+对应代码：[lesson_64_long_term_memory.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_64_long_term_memory.py)。
+
 ## 一、短期记忆和长期记忆
 
 可以这样区分：

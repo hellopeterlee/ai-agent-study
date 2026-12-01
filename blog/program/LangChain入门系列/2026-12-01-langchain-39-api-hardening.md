@@ -20,6 +20,8 @@ description: "为 Agent HTTP 接口增加输入长度校验、滑动窗口限流
 
 <!-- truncate -->
 
+对应代码：[lesson_39_api_hardening.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_39_api_hardening.py)。
+
 ## 一、为什么 API 需要防护
 
 如果没有限制，客户端可能发送空问题、超长 Prompt、短时间重复请求，触发大量模型调用，并把内部异常暴露给用户。

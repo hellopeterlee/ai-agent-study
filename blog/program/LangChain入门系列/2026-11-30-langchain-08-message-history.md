@@ -12,6 +12,8 @@ description: "从最小图开始理解 LangGraph 节点、边、状态和多轮�
 
 <!-- truncate -->
 
+对应代码：[lesson_08_message_history.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_08_message_history.py)。
+
 ## 一、LangGraph 是什么
 
 LangGraph 用“图”的方式编排应用流程：

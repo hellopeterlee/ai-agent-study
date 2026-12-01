@@ -20,6 +20,8 @@ description: "从任务状态、仓储接口和 Worker 入手，理解如何把 
 
 <!-- truncate -->
 
+对应代码：[lesson_41_task_persistence.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_41_task_persistence.py)。
+
 ## 一、为什么不能让 HTTP 请求一直等待
 
 如果一个请求需要 10 分钟，就会遇到连接超时、进程重启丢失、并发连接占满和无法查看进度等问题。

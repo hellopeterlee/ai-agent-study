@@ -12,6 +12,8 @@ description: "从零理解 LangGraph 异步节点、ainvoke、astream 和 asynci
 
 <!-- truncate -->
 
+对应代码：[lesson_25_async_parallel_agent.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_25_async_parallel_agent.py)。
+
 现在可以进一步优化执行速度。
 
 假设用户同时问：

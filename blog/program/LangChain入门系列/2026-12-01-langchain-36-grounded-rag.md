@@ -20,6 +20,8 @@ description: "让 RAG 返回答案、引用来源和信心分数，并检查引�
 
 <!-- truncate -->
 
+对应代码：[lesson_36_grounded_rag.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_36_grounded_rag.py)。
+
 ## 一、RAG 的核心风险
 
 一个 RAG 应用可能出现：

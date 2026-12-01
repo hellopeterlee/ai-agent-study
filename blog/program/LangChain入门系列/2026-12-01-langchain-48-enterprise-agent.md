@@ -14,6 +14,8 @@ description: "把多租户、认证、限流、Prompt Injection 防护和 LangCh
 
 <!-- truncate -->
 
+对应代码：[lesson_48_enterprise_agent.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_48_enterprise_agent.py)。
+
 ## 一、综合服务的请求链路
 
 ```text

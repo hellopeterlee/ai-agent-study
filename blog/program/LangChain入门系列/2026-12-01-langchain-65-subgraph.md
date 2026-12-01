@@ -16,6 +16,8 @@ description: "学习把研究流程封装为 LangGraph Subgraph，让复杂 Agen
 
 <!-- truncate -->
 
+对应代码：[lesson_65_subgraph.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_65_subgraph.py)。
+
 ## 一、Subgraph 是什么
 
 Subgraph 就是“图中的一张图”。

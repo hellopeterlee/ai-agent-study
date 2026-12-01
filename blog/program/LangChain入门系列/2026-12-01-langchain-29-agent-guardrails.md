@@ -12,6 +12,8 @@ Agent 一旦可以调用工具，就不再只是“回答文字”。
 
 <!-- truncate -->
 
+对应代码：[lesson_29_agent_guardrails.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_29_agent_guardrails.py)。
+
 它可能会：
 
 - 查询数据库；

@@ -16,6 +16,8 @@ List 适合简单的先进先出队列，但当我们需要多个 Worker、消�
 
 <!-- truncate -->
 
+对应代码：[lesson_50_redis_streams.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_50_redis_streams.py)。
+
 ## 一、为什么需要事件驱动
 
 同步调用通常是这样：

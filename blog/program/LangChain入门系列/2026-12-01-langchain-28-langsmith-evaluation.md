@@ -12,6 +12,8 @@ description: "从零理解 LangSmith 追踪、标签、元数据和本地评估�
 
 <!-- truncate -->
 
+对应代码：[lesson_28_langsmith_evaluation.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_28_langsmith_evaluation.py)。
+
 这能帮助我们学习流程，但真实项目还需要回答：
 
 - 哪一次模型调用最慢？

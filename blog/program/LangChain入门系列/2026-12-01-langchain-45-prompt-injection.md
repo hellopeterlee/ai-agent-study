@@ -21,6 +21,8 @@ description: "识别常见 Prompt Injection 攻击，并从输入检测、工具
 
 <!-- truncate -->
 
+对应代码：[lesson_45_prompt_injection.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_45_prompt_injection.py)。
+
 ## 一、什么是 Prompt Injection
 
 Prompt Injection 是把恶意指令混入用户输入、网页内容、文档或工具返回值，诱导模型改变原有任务。

@@ -12,6 +12,8 @@ description: "使用千帆在线 Embedding 和 Chroma 完成真正的语义检�
 
 <!-- truncate -->
 
+对应代码：[lesson_10_vector_rag.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_10_vector_rag.py)。
+
 ## 一、Embedding 是什么
 
 Embedding 会把文本转换成一串数字：

@@ -12,6 +12,8 @@ description: "从零理解如何在 LangGraph Agent 中加入人工确认，让�
 
 <!-- truncate -->
 
+对应代码：[lesson_22_human_approval.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_22_human_approval.py)。
+
 第 21 步，我们让 Agent 能够记住多轮会话。
 
 但是，Agent 仍然不能不加限制地执行所有工具。

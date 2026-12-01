@@ -21,6 +21,8 @@ description: "学习用并发基准同时观察 Agent 的吞吐、延迟和估�
 
 <!-- truncate -->
 
+对应代码：[lesson_74_performance_budget.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_74_performance_budget.py)。
+
 ## 一、定义性能报告
 
 ```python

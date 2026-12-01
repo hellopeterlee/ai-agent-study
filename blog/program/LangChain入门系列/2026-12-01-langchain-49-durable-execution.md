@@ -16,6 +16,8 @@ description: "从内存暂停恢复升级到 PostgreSQL Checkpointer，理解 La
 
 <!-- truncate -->
 
+对应代码：[lesson_49_durable_execution.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_49_durable_execution.py)。
+
 ## 一、什么是 Durable Execution
 
 Durable Execution 可以翻译成“可持久化执行”。

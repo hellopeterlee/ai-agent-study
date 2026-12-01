@@ -21,6 +21,8 @@ RAG 回答质量差时，不要只说“模型不够聪明”。
 
 <!-- truncate -->
 
+对应代码：[lesson_43_rag_quality.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_43_rag_quality.py)。
+
 ## 一、Precision 和 Recall
 
 假设正确资料是 A，检索结果是 A、B、C。

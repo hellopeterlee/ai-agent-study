@@ -12,6 +12,8 @@ description: "从零理解如何使用 LangGraph 编排一个可以循环调用�
 
 <!-- truncate -->
 
+对应代码：[lesson_20_langgraph_agent.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_20_langgraph_agent.py)。
+
 但是第 19 步的流程是手写的：
 
 ```text

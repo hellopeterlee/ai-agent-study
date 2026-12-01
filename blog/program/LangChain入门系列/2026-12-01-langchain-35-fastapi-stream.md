@@ -14,6 +14,8 @@ description: "把 LangChain 的 stream 转换成 FastAPI Server-Sent Events 接�
 
 <!-- truncate -->
 
+对应代码：[lesson_35_fastapi_stream.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_35_fastapi_stream.py)。
+
 ## 一、为什么需要流式接口
 
 普通接口通常要等模型完整回答后才返回：

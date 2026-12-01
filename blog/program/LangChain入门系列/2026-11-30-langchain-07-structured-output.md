@@ -12,6 +12,8 @@ description: "让模型返回可校验、可直接被程序使用的结构化对
 
 <!-- truncate -->
 
+对应代码：[lesson_07_structured_output.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_07_structured_output.py)。
+
 ## 一、自然语言输出的问题
 
 普通回答可能是：

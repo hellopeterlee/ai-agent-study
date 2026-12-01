@@ -12,6 +12,8 @@ description: "组合关键词检索和向量检索，并使用 RRF 融合两路�
 
 <!-- truncate -->
 
+对应代码：[lesson_17_hybrid_retrieval.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_17_hybrid_retrieval.py)。
+
 ## 一、两种检索方式的特点
 
 关键词检索擅长：

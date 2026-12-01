@@ -18,6 +18,8 @@ description: "学习把检索、租户边界、引用和答案可信度组合成
 
 <!-- truncate -->
 
+对应代码：[lesson_62_enterprise_knowledge_agent.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_62_enterprise_knowledge_agent.py)。
+
 ## 一、答案不应该只有一段文字
 
 如果服务只返回：

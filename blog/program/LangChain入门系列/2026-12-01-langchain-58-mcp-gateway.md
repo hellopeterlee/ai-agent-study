@@ -14,6 +14,8 @@ MCP 解决了工具发现和调用协议问题，但不等于工具调用天然�
 
 <!-- truncate -->
 
+对应代码：[lesson_58_mcp_gateway.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_58_mcp_gateway.py)。
+
 ## 一、为什么不能直接调用工具
 
 直接调用：

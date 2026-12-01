@@ -18,6 +18,8 @@ description: "把缓存、发布门禁和企业知识库 Agent 串成一次综�
 
 <!-- truncate -->
 
+对应代码：[lesson_63_capstone_release.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_63_capstone_release.py)。
+
 ## 一、Smoke Test 是什么
 
 Smoke Test 不是完整测试，而是用极少的请求确认系统“没有冒烟”。

@@ -16,6 +16,8 @@ description: "把 Prompt Injection、SSRF 和密钥脱敏整理成可重复运�
 
 <!-- truncate -->
 
+对应代码：[lesson_73_security_red_team.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_73_security_red_team.py)。
+
 ## 一、安全用例也是测试用例
 
 一条安全用例包含：

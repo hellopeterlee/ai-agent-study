@@ -16,6 +16,8 @@ Agent 工具一旦产生副作用，重复执行就可能造成真实损失。
 
 <!-- truncate -->
 
+对应代码：[lesson_44_tool_idempotency.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_44_tool_idempotency.py)。
+
 ## 一、为什么 Agent 容易重复调用
 
 重复调用可能来自用户重复点击、浏览器重试、网络响应丢失、Agent 自动重试、Worker 重复领取任务，或者服务端成功但客户端超时。

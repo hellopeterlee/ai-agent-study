@@ -12,6 +12,8 @@ description: "从零理解 Agent 工具调用失败后的错误处理、重试�
 
 <!-- truncate -->
 
+对应代码：[lesson_23_agent_retry.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_23_agent_retry.py)。
+
 但是，工具不一定每次都能成功：
 
 - 远程接口暂时不可用

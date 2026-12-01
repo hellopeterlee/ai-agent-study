@@ -12,6 +12,8 @@ description: "从零理解 MCP 的工具发现和调用，用本地 stdio MCP �
 
 <!-- truncate -->
 
+对应代码：[lesson_31_mcp_tools.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_31_mcp_tools.py)。
+
 如果工具属于另一个团队，或者希望被多个 AI 应用复用，就需要一个标准连接方式。
 
 第 31 步学习 MCP，也就是 Model Context Protocol：

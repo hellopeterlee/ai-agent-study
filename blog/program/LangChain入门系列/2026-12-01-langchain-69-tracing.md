@@ -22,6 +22,8 @@ Agent 出错时，光看最终的“调用失败”远远不够。
 
 <!-- truncate -->
 
+对应代码：[lesson_69_tracing.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_69_tracing.py)。
+
 ## 一、Trace 和 Span 的区别
 
 可以把一次用户请求看成一条 Trace：

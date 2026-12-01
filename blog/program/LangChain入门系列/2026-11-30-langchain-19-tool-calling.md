@@ -12,6 +12,8 @@ description: "从零理解 LangChain Tool Calling：让模型决定何时调用 
 
 <!-- truncate -->
 
+对应代码：[lesson_19_tool_calling.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_19_tool_calling.py)。
+
 但是，模型仍然只是“生成文字”。它不能真的查询天气、读取数据库、调用接口，也不能直接执行我们本地的 Python 函数。
 
 第 19 步学习 Tool Calling，也就是工具调用。完成这一课后，你会看到下面这条完整链路：

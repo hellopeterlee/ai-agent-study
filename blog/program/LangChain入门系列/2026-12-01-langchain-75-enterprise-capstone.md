@@ -18,6 +18,8 @@ description: "把授权、安全回归、知识评测、Redis/PostgreSQL就绪�
 
 <!-- truncate -->
 
+对应代码：[lesson_75_enterprise_capstone.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_75_enterprise_capstone.py)。
+
 ## 一、五道发布门禁
 
 本课检查五项：

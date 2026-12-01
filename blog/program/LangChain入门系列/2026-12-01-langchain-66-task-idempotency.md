@@ -16,6 +16,8 @@ Agent 运行中可能遇到网络断开、进程重启或人工暂停。
 
 <!-- truncate -->
 
+对应代码：[lesson_66_task_idempotency.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_66_task_idempotency.py)。
+
 ## 一、什么是副作用
 
 只计算结果的函数通常可以重复运行：

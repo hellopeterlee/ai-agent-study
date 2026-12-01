@@ -22,6 +22,8 @@ description: "使用 LangGraph interrupt 和 Command(resume) 暂停长任务，�
 
 <!-- truncate -->
 
+对应代码：[lesson_38_long_task_resume.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_38_long_task_resume.py)。
+
 ## 一、长任务不能一直占用请求
 
 普通请求通常希望几十秒内结束：

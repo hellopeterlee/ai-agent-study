@@ -12,6 +12,8 @@ description: "把安全护栏、异步工具控制、SQLite Checkpointer、流�
 
 <!-- truncate -->
 
+对应代码：[lesson_32_production_agent.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_32_production_agent.py)。
+
 - 模型调用；
 - Prompt 和 LCEL；
 - RAG；

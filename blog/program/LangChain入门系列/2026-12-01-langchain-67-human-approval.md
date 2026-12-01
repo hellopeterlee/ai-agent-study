@@ -14,6 +14,8 @@ description: "使用 LangGraph interrupt 和 PostgreSQL Checkpointer 实现可�
 
 <!-- truncate -->
 
+对应代码：[lesson_67_human_approval.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_67_human_approval.py)。
+
 ## 一、审批流程
 
 第 67 课的流程是：

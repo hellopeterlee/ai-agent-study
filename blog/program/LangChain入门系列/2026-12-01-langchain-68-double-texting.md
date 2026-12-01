@@ -14,6 +14,8 @@ description: "学习同一个会话同时收到多次请求时如何排队、拒
 
 <!-- truncate -->
 
+对应代码：[lesson_68_double_texting.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_68_double_texting.py)。
+
 ## 一、四种处理策略
 
 第 68 课实现四种常见策略：

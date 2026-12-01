@@ -21,6 +21,8 @@ description: "把测试、离线评估、安全检查和配置检查组合成发
 
 <!-- truncate -->
 
+对应代码：[lesson_40_release_gate.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_40_release_gate.py)。
+
 ## 一、为什么要有发布门禁
 
 没有门禁时，发布通常依赖：

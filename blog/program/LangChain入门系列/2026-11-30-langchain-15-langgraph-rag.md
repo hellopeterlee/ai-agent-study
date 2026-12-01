@@ -12,6 +12,8 @@ description: "把问题改写、检索、回答和历史保存拆成 LangGraph �
 
 <!-- truncate -->
 
+对应代码：[lesson_15_langgraph_rag.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_15_langgraph_rag.py)。
+
 ## 一、为什么使用 LangGraph
 
 当 RAG 只有几行代码时，普通 LCEL 链已经足够：

@@ -12,6 +12,8 @@ description: "用通俗例子理解 RunnableParallel、RunnableLambda 和 Runnab
 
 <!-- truncate -->
 
+对应代码：[lesson_06_parallel_runnables.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_06_parallel_runnables.py)。
+
 ## 一、先理解 Runnable
 
 Runnable 可以简单理解为“可以被 LangChain 统一调用的对象”。只要对象符合 Runnable 的接口，就可以使用：

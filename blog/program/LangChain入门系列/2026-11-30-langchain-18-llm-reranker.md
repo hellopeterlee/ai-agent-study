@@ -12,6 +12,8 @@ description: "让模型重新判断候选文档的相关性，只把最有价值
 
 <!-- truncate -->
 
+对应代码：[lesson_18_llm_reranker.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_18_llm_reranker.py)。
+
 ## 一、召回和重排不是一回事
 
 检索系统通常分成两层：

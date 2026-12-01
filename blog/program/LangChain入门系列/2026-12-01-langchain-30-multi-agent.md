@@ -12,6 +12,8 @@ description: "用 Planner、Researcher 和 Writer 三个角色搭建多 Agent �
 
 <!-- truncate -->
 
+对应代码：[lesson_30_multi_agent.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_30_multi_agent.py)。
+
 它接收问题、决定是否调用工具，然后生成答案。当任务变复杂时，一个 Agent 可能要同时负责拆解任务、搜集资料、判断资料质量、组织结构和撰写答案。
 
 把所有职责塞进一个 Prompt，往往会越来越难维护。

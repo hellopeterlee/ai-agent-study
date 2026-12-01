@@ -20,6 +20,8 @@ description: "解决多轮对话中的指代问题，让 RAG 理解“它”“�
 
 <!-- truncate -->
 
+对应代码：[lesson_14_history_aware_rag.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_14_history_aware_rag.py)。
+
 ## 一、普通 RAG 的问题
 
 普通 RAG 直接把当前问题拿去检索：

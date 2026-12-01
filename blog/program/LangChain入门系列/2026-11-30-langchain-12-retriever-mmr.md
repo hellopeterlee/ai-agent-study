@@ -12,6 +12,8 @@ description: "理解 VectorStore 和 Retriever 的区别，并学习 MMR 如何�
 
 <!-- truncate -->
 
+对应代码：[lesson_12_retriever_mmr.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_12_retriever_mmr.py)。
+
 ## 一、VectorStore 和 Retriever 的区别
 
 VectorStore 是向量存储和搜索能力：

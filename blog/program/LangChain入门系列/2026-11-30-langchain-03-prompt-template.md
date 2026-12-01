@@ -12,6 +12,8 @@ description: "使用 ChatPromptTemplate 管理固定提示词和动态变量。"
 
 <!-- truncate -->
 
+对应代码：[lesson_03_prompt_template.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_03_prompt_template.py)。
+
 ## 一、什么是 Prompt 模板
 
 普通字符串：

@@ -14,6 +14,8 @@ description: "学习区分存活检查和就绪检查，并用 Redis 与 Postgre
 
 <!-- truncate -->
 
+对应代码：[lesson_71_health_readiness.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_71_health_readiness.py)。
+
 ## 一、存活和就绪
 
 常见的两个概念：

@@ -12,6 +12,8 @@ description: "从 InMemorySaver 过渡到 SQLite Checkpointer，理解 thread_id
 
 <!-- truncate -->
 
+对应代码：[lesson_27_sqlite_checkpoint.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_27_sqlite_checkpoint.py)。
+
 ```python
 from langgraph.checkpoint.memory import InMemorySaver
 ```

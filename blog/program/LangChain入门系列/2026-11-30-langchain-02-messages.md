@@ -12,6 +12,8 @@ description: "理解 LangChain 中的消息类型和 system、human、assistant 
 
 <!-- truncate -->
 
+对应代码：[lesson_02_messages.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_02_messages.py)。
+
 ## 一、为什么要区分消息角色
 
 下面两句话的作用完全不同：

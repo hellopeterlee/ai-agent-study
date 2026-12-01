@@ -12,6 +12,8 @@ description: "让 LangGraph 根据资料相关性选择回答分支或安全兜�
 
 <!-- truncate -->
 
+对应代码：[lesson_16_conditional_rag.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_16_conditional_rag.py)。
+
 ## 一、为什么需要兜底
 
 如果知识库只有 LangChain 内容，用户却问：

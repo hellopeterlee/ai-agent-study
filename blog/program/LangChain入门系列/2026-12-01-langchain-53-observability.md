@@ -14,6 +14,8 @@ Agent 上线后，最常见的问题不是“能不能运行”，而是“为�
 
 <!-- truncate -->
 
+对应代码：[lesson_53_observability.py](https://github.com/hellopeterlee/ai-agent-study/blob/main/langchain-study-code/lessons/lesson_53_observability.py)。
+
 ## 一、普通日志有什么问题
 
 普通日志：
